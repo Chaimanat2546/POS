@@ -1,0 +1,20 @@
+{
+    email chaymanus2003@gmail.com
+    auto_https off
+}
+
+# Frontend
+pos.hooppul.codes {
+    tls {
+        on_demand
+    }
+    reverse_proxy localhost:3000
+}
+
+# Backend API
+api.hooppul.codes {
+    tls {
+        on_demand
+    }
+    reverse_proxy localhost:3001
+}
